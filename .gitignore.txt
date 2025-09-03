@@ -1,0 +1,9 @@
+# Python cache
+__pycache__/
+
+# Log files
+*.log
+
+# Environment folders
+venv/
+.env
